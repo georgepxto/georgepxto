@@ -13,7 +13,7 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <rect x="28" y="50" width="24" height="2" fill="#1f8f4e"/>
 <text x="28" y="38" class="eyebrow">ATIVIDADE NO GITHUB</text>
 <text x="832" y="38" class="eyebrow" text-anchor="end">ÚLTIMOS 12 MESES</text>
-<text x="28" y="90" class="value">962</text>
+<text x="28" y="90" class="value">964</text>
 <text x="28" y="110" class="label">contribuições</text>
 <line x1="213" y1="60" x2="213" y2="106" class="rule"/>
 <text x="229" y="90" class="value">357</text>
@@ -405,7 +405,8 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <rect x="814" y="190" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-12-01: 7</title></rect>
 <rect x="814" y="205" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-12-02: 19</title></rect>
 <rect x="814" y="220" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-12-03: 16</title></rect>
-<rect x="814" y="235" width="12" height="12" rx="2" fill="#0f3b23"><title>2026-12-04: 1</title></rect>
+<rect x="814" y="235" width="12" height="12" rx="2" fill="#146b37"><title>2026-12-04: 2</title></rect>
+<rect x="814" y="250" width="12" height="12" rx="2" fill="#0f3b23"><title>2026-12-05: 1</title></rect>
 <text x="709" y="290" class="label" text-anchor="end">menos</text>
 <rect x="720" y="280" width="12" height="12" rx="2" fill="#161b22"/>
 <rect x="735" y="280" width="12" height="12" rx="2" fill="#0f3b23"/>
