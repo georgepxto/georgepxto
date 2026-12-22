@@ -13,7 +13,7 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <rect x="28" y="50" width="24" height="2" fill="#1f8f4e"/>
 <text x="28" y="38" class="eyebrow">ATIVIDADE NO GITHUB</text>
 <text x="832" y="38" class="eyebrow" text-anchor="end">ÚLTIMOS 12 MESES</text>
-<text x="28" y="90" class="value">1.233</text>
+<text x="28" y="90" class="value">1.248</text>
 <text x="28" y="110" class="label">contribuições</text>
 <line x1="213" y1="60" x2="213" y2="106" class="rule"/>
 <text x="229" y="90" class="value">330</text>
@@ -247,14 +247,14 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <rect x="484" y="205" width="12" height="12" rx="2" fill="#146b37"><title>2026-07-22: 3</title></rect>
 <rect x="484" y="220" width="12" height="12" rx="2" fill="#161b22"><title>2026-07-23: 0</title></rect>
 <rect x="484" y="235" width="12" height="12" rx="2" fill="#161b22"><title>2026-07-24: 0</title></rect>
-<rect x="484" y="250" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-07-25: 9</title></rect>
+<rect x="484" y="250" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-07-25: 9</title></rect>
 <rect x="499" y="160" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-07-26: 11</title></rect>
 <rect x="499" y="175" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-07-27: 15</title></rect>
 <rect x="499" y="190" width="12" height="12" rx="2" fill="#161b22"><title>2026-07-28: 0</title></rect>
 <rect x="499" y="205" width="12" height="12" rx="2" fill="#161b22"><title>2026-07-29: 0</title></rect>
 <rect x="499" y="220" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-07-30: 5</title></rect>
 <rect x="499" y="235" width="12" height="12" rx="2" fill="#146b37"><title>2026-07-31: 3</title></rect>
-<rect x="499" y="250" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-08-01: 9</title></rect>
+<rect x="499" y="250" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-08-01: 9</title></rect>
 <text x="514" y="150" class="month">ago</text>
 <rect x="514" y="160" width="12" height="12" rx="2" fill="#161b22"><title>2026-08-02: 0</title></rect>
 <rect x="514" y="175" width="12" height="12" rx="2" fill="#161b22"><title>2026-08-03: 0</title></rect>
@@ -318,7 +318,7 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <rect x="634" y="190" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-09-29: 7</title></rect>
 <rect x="634" y="205" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-09-30: 4</title></rect>
 <rect x="634" y="220" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-10-01: 7</title></rect>
-<rect x="634" y="235" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-10-02: 9</title></rect>
+<rect x="634" y="235" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-10-02: 9</title></rect>
 <rect x="634" y="250" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-10-03: 17</title></rect>
 <text x="649" y="150" class="month">out</text>
 <rect x="649" y="160" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-10-04: 12</title></rect>
@@ -329,7 +329,7 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <rect x="649" y="235" width="12" height="12" rx="2" fill="#161b22"><title>2026-10-09: 0</title></rect>
 <rect x="649" y="250" width="12" height="12" rx="2" fill="#161b22"><title>2026-10-10: 0</title></rect>
 <rect x="664" y="160" width="12" height="12" rx="2" fill="#161b22"><title>2026-10-11: 0</title></rect>
-<rect x="664" y="175" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-10-12: 9</title></rect>
+<rect x="664" y="175" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-10-12: 9</title></rect>
 <rect x="664" y="190" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-10-13: 19</title></rect>
 <rect x="664" y="205" width="12" height="12" rx="2" fill="#146b37"><title>2026-10-14: 2</title></rect>
 <rect x="664" y="220" width="12" height="12" rx="2" fill="#0f3b23"><title>2026-10-15: 1</title></rect>
@@ -337,7 +337,7 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <rect x="664" y="250" width="12" height="12" rx="2" fill="#146b37"><title>2026-10-17: 2</title></rect>
 <rect x="679" y="160" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-10-18: 14</title></rect>
 <rect x="679" y="175" width="12" height="12" rx="2" fill="#161b22"><title>2026-10-19: 0</title></rect>
-<rect x="679" y="190" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-10-20: 9</title></rect>
+<rect x="679" y="190" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-10-20: 9</title></rect>
 <rect x="679" y="205" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-10-21: 7</title></rect>
 <rect x="679" y="220" width="12" height="12" rx="2" fill="#146b37"><title>2026-10-22: 3</title></rect>
 <rect x="679" y="235" width="12" height="12" rx="2" fill="#146b37"><title>2026-10-23: 2</title></rect>
@@ -355,7 +355,7 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <rect x="709" y="190" width="12" height="12" rx="2" fill="#161b22"><title>2026-11-03: 0</title></rect>
 <rect x="709" y="205" width="12" height="12" rx="2" fill="#161b22"><title>2026-11-04: 0</title></rect>
 <rect x="709" y="220" width="12" height="12" rx="2" fill="#161b22"><title>2026-11-05: 0</title></rect>
-<rect x="709" y="235" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-11-06: 9</title></rect>
+<rect x="709" y="235" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-11-06: 9</title></rect>
 <rect x="709" y="250" width="12" height="12" rx="2" fill="#161b22"><title>2026-11-07: 0</title></rect>
 <rect x="724" y="160" width="12" height="12" rx="2" fill="#161b22"><title>2026-11-08: 0</title></rect>
 <rect x="724" y="175" width="12" height="12" rx="2" fill="#146b37"><title>2026-11-09: 2</title></rect>
@@ -387,7 +387,7 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <rect x="769" y="250" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-12-05: 6</title></rect>
 <text x="784" y="150" class="month">dez</text>
 <rect x="784" y="160" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-12-06: 18</title></rect>
-<rect x="784" y="175" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-12-07: 9</title></rect>
+<rect x="784" y="175" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-12-07: 9</title></rect>
 <rect x="784" y="190" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-12-08: 14</title></rect>
 <rect x="784" y="205" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-12-09: 42</title></rect>
 <rect x="784" y="220" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-12-10: 30</title></rect>
@@ -401,7 +401,8 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <rect x="799" y="235" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-12-18: 15</title></rect>
 <rect x="799" y="250" width="12" height="12" rx="2" fill="#146b37"><title>2026-12-19: 3</title></rect>
 <rect x="814" y="160" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-12-20: 6</title></rect>
-<rect x="814" y="175" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-12-21: 8</title></rect>
+<rect x="814" y="175" width="12" height="12" rx="2" fill="#3fbf73"><title>2026-12-21: 14</title></rect>
+<rect x="814" y="190" width="12" height="12" rx="2" fill="#1f8f4e"><title>2026-12-22: 9</title></rect>
 <text x="709" y="290" class="label" text-anchor="end">menos</text>
 <rect x="720" y="280" width="12" height="12" rx="2" fill="#161b22"/>
 <rect x="735" y="280" width="12" height="12" rx="2" fill="#0f3b23"/>
