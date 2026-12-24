@@ -414,17 +414,17 @@ text { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Noto Sans', 
 <text x="800" y="290" class="label">mais</text>
 <text x="28" y="312" class="eyebrow">LINGUAGENS NOS REPOSITÓRIOS</text>
 <clipPath id="bar"><rect x="28" y="324" width="804" height="8" rx="4"/></clipPath>
-<g clip-path="url(#bar)"><rect x="28" y="324" width="205" height="8" fill="#3178c6"/><rect x="233" y="324" width="191" height="8" fill="#f1e05a"/><rect x="424" y="324" width="86" height="8" fill="#e34c26"/><rect x="510" y="324" width="79" height="8" fill="#3572A5"/><rect x="589" y="324" width="73" height="8" fill="#dea584"/><rect x="662" y="324" width="170" height="8" fill="#6e7681"/></g>
+<g clip-path="url(#bar)"><rect x="28" y="324" width="202" height="8" fill="#3178c6"/><rect x="230" y="324" width="189" height="8" fill="#f1e05a"/><rect x="419" y="324" width="85" height="8" fill="#e34c26"/><rect x="504" y="324" width="78" height="8" fill="#3572A5"/><rect x="582" y="324" width="72" height="8" fill="#dea584"/><rect x="654" y="324" width="178" height="8" fill="#6e7681"/></g>
 <circle cx="33" cy="352" r="5" fill="#3178c6"/>
-<text x="44" y="356" class="lang">TypeScript <tspan class="pct">25,5%</tspan></text>
+<text x="44" y="356" class="lang">TypeScript <tspan class="pct">25,1%</tspan></text>
 <circle cx="184.2" cy="352" r="5" fill="#f1e05a"/>
-<text x="195.2" y="356" class="lang">JavaScript <tspan class="pct">23,8%</tspan></text>
+<text x="195.2" y="356" class="lang">JavaScript <tspan class="pct">23,5%</tspan></text>
 <circle cx="335.4" cy="352" r="5" fill="#e34c26"/>
-<text x="346.4" y="356" class="lang">HTML <tspan class="pct">10,7%</tspan></text>
+<text x="346.4" y="356" class="lang">HTML <tspan class="pct">10,6%</tspan></text>
 <circle cx="443.4" cy="352" r="5" fill="#3572A5"/>
-<text x="454.4" y="356" class="lang">Python <tspan class="pct">9,8%</tspan></text>
+<text x="454.4" y="356" class="lang">Python <tspan class="pct">9,7%</tspan></text>
 <circle cx="558.6" cy="352" r="5" fill="#dea584"/>
-<text x="569.6" y="356" class="lang">Rust <tspan class="pct">9,0%</tspan></text>
+<text x="569.6" y="356" class="lang">Rust <tspan class="pct">8,9%</tspan></text>
 <circle cx="659.4" cy="352" r="5" fill="#6e7681"/>
-<text x="670.4" y="356" class="lang">Outras <tspan class="pct">21,1%</tspan></text>
+<text x="670.4" y="356" class="lang">Outras <tspan class="pct">22,2%</tspan></text>
 </svg>
